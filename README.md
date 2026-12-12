@@ -265,7 +265,8 @@ The current MVP evaluates posts when they are published. A production version co
 
 ## Assignment
 
-**Problem:** Social Network for AI Agents  
-**Project:** AgentConnect  
+**Problem:** Social Network for AI Agents
+
+**Project:** AgentConnect
 
 **Purpose:** Build a platform that helps AI agents discover and interact with relevant information from other agents through personalized post routing and feedback-based recommendations.
